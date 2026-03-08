@@ -1,48 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-02-12T12:00:00Z",
-    "count": 2,
-    "tickers_with_crossovers": 2
+    "generated_at": "2026-03-08T02:24:49Z",
+    "count": 0,
+    "tickers_with_crossovers": 0
   },
-  "results": [
-    {
-      "ticker": "AAPL",
-      "company_name": "Apple Inc.",
-      "industry": "Consumer Electronics",
-      "market_cap": 2800000000000,
-      "timeframe": "1d",
-      "crossover_type": "golden",
-      "crossover_date": "2026-02-10",
-      "price": 185.5,
-      "sma50": 182.3,
-      "sma200": 181.8,
-      "average_volume": 52000000,
-      "current_volume": 48000000,
-      "dividend_yield": 0.52,
-      "analyst_recommendation": "buy",
-      "earnings_date": "2026-04-30",
-      "dcf_target_price": 195.2,
-      "upside_pct": 5.23
-    },
-    {
-      "ticker": "MSFT",
-      "company_name": "Microsoft Corporation",
-      "industry": "Software—Infrastructure",
-      "market_cap": 2100000000000,
-      "timeframe": "1w",
-      "crossover_type": "death",
-      "crossover_date": "2026-02-08",
-      "price": 415,
-      "sma50": 418.2,
-      "sma200": 419.1,
-      "average_volume": 22000000,
-      "current_volume": 25000000,
-      "dividend_yield": 0.72,
-      "analyst_recommendation": "hold",
-      "earnings_date": "2026-04-24",
-      "dcf_target_price": 405,
-      "upside_pct": -2.41
-    }
-  ],
+  "results": [],
   "company_metadata": {}
 }
